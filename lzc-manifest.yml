@@ -8,8 +8,8 @@ application:
 services:
   moyai:
     # ghcr.io/berriai/moyai:quickstart
-    # upstream: ghcr.io/berriai/moyai:quickstart@sha256:6af8b5968c4dee362659f467788446ccac1dd18626bc77515d89559f0c5fc7b1
-    image: ghcr.io/berriai/moyai:quickstart@sha256:6af8b5968c4dee362659f467788446ccac1dd18626bc77515d89559f0c5fc7b1
+    # upstream: ghcr.io/berriai/moyai:quickstart@sha256:2f83824dfc54e137eb3d0aae80fef1f75c4e61b1305fcabdc80156f486848fff
+    image: ghcr.io/berriai/moyai:quickstart@sha256:2f83824dfc54e137eb3d0aae80fef1f75c4e61b1305fcabdc80156f486848fff
     environment:
       - DATA_DIR=/data
       - WORKSPACE_PASSWORD={{ .U.workspace_password }}
